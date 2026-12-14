@@ -1,0 +1,206 @@
+{
+  "name": "",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-f848310a5bd1",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "pc1": {
+      "index": "0",
+      "shortname": "pc1",
+      "longname": "clab--pc1",
+      "fqdn": "pc1..io",
+      "group": "",
+      "labdir": "/home/tawan/CEPP_Prepare/clab-/pc1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-git-hash": "b887f71",
+        "clab-mgmt-net-bridge": "br-f848310a5bd1",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/tawan/CEPP_Prepare/clab-/pc1",
+        "clab-node-longname": "clab--pc1",
+        "clab-node-name": "pc1",
+        "clab-node-type": "",
+        "clab-owner": "tawan",
+        "clab-topo-file": "/home/tawan/CEPP_Prepare/lab1.clab.yaml",
+        "containerlab": ""
+      },
+      "port-bindings": [
+      ]
+    },
+    "pc2": {
+      "index": "1",
+      "shortname": "pc2",
+      "longname": "clab--pc2",
+      "fqdn": "pc2..io",
+      "group": "",
+      "labdir": "/home/tawan/CEPP_Prepare/clab-/pc2",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-git-hash": "b887f71",
+        "clab-mgmt-net-bridge": "br-f848310a5bd1",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/tawan/CEPP_Prepare/clab-/pc2",
+        "clab-node-longname": "clab--pc2",
+        "clab-node-name": "pc2",
+        "clab-node-type": "",
+        "clab-owner": "tawan",
+        "clab-topo-file": "/home/tawan/CEPP_Prepare/lab1.clab.yaml",
+        "containerlab": ""
+      },
+      "port-bindings": [
+      ]
+    },
+    "r1": {
+      "index": "2",
+      "shortname": "r1",
+      "longname": "clab--r1",
+      "fqdn": "r1..io",
+      "group": "",
+      "labdir": "/home/tawan/CEPP_Prepare/clab-/r1",
+      "kind": "linux",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-git-hash": "b887f71",
+        "clab-mgmt-net-bridge": "br-f848310a5bd1",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/tawan/CEPP_Prepare/clab-/r1",
+        "clab-node-longname": "clab--r1",
+        "clab-node-name": "r1",
+        "clab-node-type": "",
+        "clab-owner": "tawan",
+        "clab-topo-file": "/home/tawan/CEPP_Prepare/lab1.clab.yaml",
+        "containerlab": ""
+      },
+      "port-bindings": [
+      ]
+    },
+    "r2": {
+      "index": "3",
+      "shortname": "r2",
+      "longname": "clab--r2",
+      "fqdn": "r2..io",
+      "group": "",
+      "labdir": "/home/tawan/CEPP_Prepare/clab-/r2",
+      "kind": "linux",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-git-hash": "b887f71",
+        "clab-mgmt-net-bridge": "br-f848310a5bd1",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/tawan/CEPP_Prepare/clab-/r2",
+        "clab-node-longname": "clab--r2",
+        "clab-node-name": "r2",
+        "clab-node-type": "",
+        "clab-owner": "tawan",
+        "clab-topo-file": "/home/tawan/CEPP_Prepare/lab1.clab.yaml",
+        "containerlab": ""
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:18:ce:36",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:e8:34:cd",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:6a:0e:62",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:ef:ab:03",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:f2:ff:3c",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:0e:da:14",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

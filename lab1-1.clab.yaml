@@ -1,0 +1,19 @@
+topology:
+  nodes:
+    r1:
+      kind: linux
+      image: quay.io/frrouting/frr:10.2.1
+    r2:
+      kind: linux
+      image: quay.io/frrouting/frr:10.2.1
+    pc1:
+      kind: linux
+      image: alpine:latest
+    pc2:
+      kind: linux
+      image: alpine:latest
+
+  links:
+    - endpoints: ["r1:eth1", "r2:eth1"]
+    - endpoints: ["pc1:eth1", "r1:eth2"]
+    - endpoints: ["pc2:eth1", "r2:eth2"]
